@@ -1,0 +1,13 @@
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+*.tfvars
+.terraform.lock.hcl
+terraform/build/
+
+# OS
+.DS_Store
+
+# Editor
+.vscode/
